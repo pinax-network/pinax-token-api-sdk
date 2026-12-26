@@ -36,11 +36,11 @@ npm install @pinax/api
 
 ### Authentication
 
-Get your API key from [pinax.network](https://pinax.network).
+Create a JWT at [app.pinax.network/keys](https://app.pinax.network/keys). The client sends it as a Bearer token, so use the JWT rather than the API key. Existing JWTs issued by The Graph Market still work.
 
 ```typescript
 const client = new PinaxAPI({
-  apiToken: "YOUR_API_KEY_HERE" // or set PINAX_API_KEY in your environment
+  apiToken: "YOUR_JWT_HERE"
 });
 ```
 
@@ -50,7 +50,7 @@ const client = new PinaxAPI({
 import { PinaxAPI, EVMChains } from "@pinax/api";
 
 const client = new PinaxAPI({
-  apiToken: "YOUR_API_KEY_HERE"
+  apiToken: "YOUR_JWT_HERE"
 });
 
 // Get EVM token transfers using chain constants
@@ -151,7 +151,7 @@ bun run build
 ## Related Resources
 
 - [Pinax API Documentation](https://docs.pinax.network)
-- [Pinax](https://pinax.network) - Get your API key
+- [API keys](https://app.pinax.network/keys) - Create a JWT
 
 ## License
 

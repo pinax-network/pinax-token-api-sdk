@@ -4,11 +4,11 @@ This folder contains TypeScript examples demonstrating how to use the `@pinax/ap
 
 ## Prerequisites
 
-1. Get your API key from [The Graph Market](https://thegraph.market)
-2. Set your API key as an environment variable:
+1. Create a JWT at [app.pinax.network/keys](https://app.pinax.network/keys). Existing JWTs issued by The Graph Market still work.
+2. Set the JWT as an environment variable:
 
    ```bash
-   export PINAX_API_KEY="your-api-key"
+   export PINAX_API_KEY="your-jwt"
    ```
 
 ## Running Examples

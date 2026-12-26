@@ -194,7 +194,8 @@ export const SVMChains = {
 export interface PinaxClientOptions {
   /**
    * Bearer token for authentication.
-   * Get your API token at https://thegraph.market
+   * Create a JWT at https://app.pinax.network/keys
+   * Existing JWTs issued by The Graph Market still work.
    *
    * Required for most API endpoints. Some monitoring endpoints
    * like health, version, and networks may work without authentication.
@@ -1297,7 +1298,7 @@ class HyperliquidApi {
  * ```typescript
  * import { PinaxAPI } from "@pinax/api";
  *
- * const client = new PinaxAPI({ apiToken: "YOUR_API_KEY_HERE" });
+ * const client = new PinaxAPI({ apiToken: "YOUR_JWT_HERE" });
  *
  * // Get EVM transfers
  * const transfers = await client.evm.tokens.getTransfers({
